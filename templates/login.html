@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block title %}Login · MBTI KNN{% endblock %}{% block content %}
+<section class="auth card"><p class="eyebrow">KELOMPOK 6</p><h1>Selamat datang</h1><p class="muted">Masuk untuk mengikuti tes rekomendasi MBTI.</p>
+<form method="post"><label>Username</label><input name="username" required autofocus><label>Password</label><input type="password" name="password" required><button class="primary">Login</button></form>
+<p class="muted center">Belum punya akun? <a href="{{url_for('register')}}">Daftar</a></p><p class="hint">Demo admin: admin / admin123</p></section>{% endblock %}
